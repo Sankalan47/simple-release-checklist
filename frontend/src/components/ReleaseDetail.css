@@ -1,0 +1,261 @@
+/* ── Detail page wrapper ─────────────────────────────── */
+.detail-page {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* ── Toolbar (breadcrumb + delete) ───────────────────── */
+.detail-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 16px 0;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.breadcrumb-link {
+  color: var(--accent);
+  font-weight: 600;
+  font-family: "Syne", sans-serif;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.15s;
+}
+.breadcrumb-link:hover {
+  opacity: 0.7;
+}
+
+.breadcrumb-sep {
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.breadcrumb-current {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Delete button in toolbar */
+.btn-toolbar-delete {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #fff;
+  padding: 9px 18px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 700;
+  font-family: "Syne", sans-serif;
+  transition: background 0.15s;
+}
+.btn-toolbar-delete:hover {
+  background: var(--accent-hover);
+}
+
+.toolbar-confirm {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.confirm-text {
+  font-size: 13px;
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.btn-confirm-danger {
+  background: var(--danger);
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 700;
+  font-family: "Syne", sans-serif;
+  transition: opacity 0.15s;
+}
+.btn-confirm-danger:hover {
+  opacity: 0.85;
+}
+
+.btn-toolbar-cancel {
+  padding: 7px 12px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dim);
+  font-family: "Syne", sans-serif;
+  border: 1px solid var(--border);
+  transition: background 0.15s;
+}
+.btn-toolbar-cancel:hover {
+  background: var(--surface2);
+}
+
+/* ── Main card ───────────────────────────────────────── */
+.detail-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 32px 36px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Release + Date fields */
+.detail-fields {
+  display: flex;
+  gap: 24px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.field-value {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 9px 14px;
+  font-size: 14px;
+  color: var(--text-dim);
+  background: var(--surface);
+  min-width: 180px;
+}
+
+/* ── Steps checklist ─────────────────────────────────── */
+.steps-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--border);
+  padding-top: 4px;
+}
+
+.step-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 4px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.1s;
+  user-select: none;
+}
+.step-row:hover {
+  background: var(--surface2);
+}
+
+.step-checkbox {
+  width: 17px;
+  height: 17px;
+  border: 1.5px solid var(--border-dark);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s;
+  color: white;
+  background: white;
+}
+.step-checkbox.checked {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.step-text {
+  font-size: 14px;
+  color: var(--text-dim);
+  transition: color 0.15s;
+}
+.step-row.completed .step-text {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+/* ── Remarks textarea ────────────────────────────────── */
+.remarks-section {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.remarks-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.remarks-textarea {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--text-dim);
+  background: var(--surface);
+  resize: vertical;
+  line-height: 1.6;
+  outline: none;
+  font-family: "Syne", sans-serif;
+  transition: border-color 0.15s;
+}
+.remarks-textarea:focus {
+  border-color: var(--accent);
+}
+.remarks-textarea::placeholder {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.remarks-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-save {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #fff;
+  padding: 9px 22px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 700;
+  font-family: "Syne", sans-serif;
+  transition: background 0.15s;
+}
+.btn-save:hover {
+  background: var(--accent-hover);
+}
+.btn-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.btn-save.saved {
+  background: var(--done);
+}

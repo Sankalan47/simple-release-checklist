@@ -1,0 +1,261 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Centered page header like the mockup */
+.page-hero {
+  text-align: center;
+  padding: 52px 24px 36px;
+}
+
+.page-hero h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+
+.page-hero p {
+  margin-top: 8px;
+  font-size: 15px;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.main {
+  flex: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 24px 60px;
+}
+
+/* The card that wraps the table */
+.releases-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.card-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.card-tab {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 2px;
+}
+
+.btn-new {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #fff;
+  padding: 9px 20px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 700;
+  font-family: "Syne", sans-serif;
+  transition: background 0.15s;
+}
+
+.btn-new:hover {
+  background: var(--accent-hover);
+}
+
+.btn-new-icon {
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 300;
+}
+
+/* Table */
+.releases-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.releases-table th {
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.releases-table th:first-child {
+  padding-left: 24px;
+}
+.releases-table th:last-child {
+  padding-right: 24px;
+}
+
+.releases-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-dim);
+  vertical-align: middle;
+}
+
+.releases-table td:first-child {
+  padding-left: 24px;
+  color: var(--text);
+  font-weight: 500;
+}
+.releases-table td:last-child {
+  padding-right: 24px;
+}
+.releases-table tr:last-child td {
+  border-bottom: none;
+}
+.releases-table tr:hover td {
+  background: var(--surface2);
+}
+
+.status-badge {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status-planned {
+  color: var(--planned);
+}
+.status-ongoing {
+  color: var(--ongoing);
+}
+.status-done {
+  color: var(--done);
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.btn-view {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dim);
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition:
+    background 0.12s,
+    color 0.12s;
+}
+.btn-view:hover {
+  background: var(--accent-light);
+  color: var(--accent);
+}
+
+.btn-view svg,
+.btn-delete-row svg {
+  flex-shrink: 0;
+}
+
+.btn-delete-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dim);
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition:
+    background 0.12s,
+    color 0.12s;
+}
+.btn-delete-row:hover {
+  background: var(--danger-light);
+  color: var(--danger);
+}
+
+/* Empty state */
+.table-empty {
+  text-align: center;
+  padding: 56px 24px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.btn-link {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: "Syne", sans-serif;
+}
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+.loading,
+.error-state {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-dim);
+  font-size: 14px;
+}
+
+.error-hint {
+  margin-top: 8px;
+  font-size: 12px;
+  font-family: "DM Mono", monospace;
+  color: var(--text-muted);
+}
+
+/* Inline confirm in table */
+.confirm-inline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-confirm-del {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--danger);
+  font-family: "Syne", sans-serif;
+  padding: 4px 10px;
+  border: 1px solid rgba(229, 62, 62, 0.3);
+  border-radius: 5px;
+  transition: background 0.12s;
+}
+.btn-confirm-del:hover {
+  background: var(--danger-light);
+}
+
+.btn-cancel-del {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-family: "Syne", sans-serif;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  transition: background 0.12s;
+}
+.btn-cancel-del:hover {
+  background: var(--surface2);
+}
